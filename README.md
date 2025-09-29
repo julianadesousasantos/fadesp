@@ -13,6 +13,13 @@ Foi desenvolvido como parte de um desafio técnico para vaga de Analista de Test
 ---
 
 ## 📂 Estrutura
-
+desafio-playwright/
+├─ tests/
+│ └─ api/
+│ ├─ crud.spec.js # Testes CRUD de usuário
+│ ├─ login.spec.js # Teste de login e captura de token
+│ └─ ping.spec.js # Teste simples de conexão (sanidade)
+├─ .gitignore
+└─ README.md
 
 
